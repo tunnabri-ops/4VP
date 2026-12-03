@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello World in 100 Languages</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>👋 Hello World in 100 Languages</h1>
+    <p class="subtitle">The same first program, in every programming language. Learn a new language by seeing how it says hello.</p>
+    <p class="progress"><strong id="langCount">–</strong> / 100 languages — new ones added gradually.</p>
+    <input id="searchInput" type="search" placeholder="Search a language…" aria-label="Search languages" />
+  </header>
+
+  <main>
+    <p id="loadError" class="error" hidden>Could not load the language list. Open this page via GitHub Pages or a local server (file:// blocks the code fetch).</p>
+    <div id="gallery" class="grid"></div>
+  </main>
+
+  <footer>
+    <p><a href="https://github.com/tunnabri-ops/hello-world-100-languages">GitHub repo</a> · MIT License · Add a language: create <code>languages/&lt;name&gt;/hello.&lt;ext&gt;</code>, add one line to <code>languages.json</code>, run <code>npm test</code>.</p>
+  </footer>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+
+    function escapeHtml(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    async function load() {
+      let registry;
+      try {
+        registry = await (await fetch("languages.json")).json();
+      } catch {
+        $("loadError").hidden = false;
+        return;
+      }
+      $("langCount").textContent = registry.length;
+      const cards = [];
+      for (const lang of registry) {
+        let code = "";
+        try {
+          code = await (await fetch(`languages/${lang.folder}/${lang.file}`)).text();
+        } catch {
+          code = "(could not load code)";
+        }
+        cards.push({ lang, code });
+      }
+      render(cards, "");
+      $("searchInput").addEventListener("input", (e) => render(cards, e.target.value.trim().toLowerCase()));
+    }
+
+    function render(cards, query) {
+      const list = cards.filter(({ lang }) => !query || lang.name.toLowerCase().includes(query));
+      $("gallery").innerHTML = list.map(({ lang, code }) => `
+        <article class="card">
+          <div class="card-head">
+            <h2>${escapeHtml(lang.name)}</h2>
+            <span class="file">${escapeHtml(lang.file)}</span>
+          </div>
+          <pre><code>${escapeHtml(code.trimEnd())}</code></pre>
+          <p class="run"><code>${escapeHtml(lang.run)}</code></p>
+          <button class="copy-btn" data-code="${encodeURIComponent(code)}">Copy code</button>
+        </article>`).join("") || `<p class="muted">No language matches "${escapeHtml(query)}".</p>`;
+    }
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".copy-btn");
+      if (!btn) return;
+      navigator.clipboard.writeText(decodeURIComponent(btn.dataset.code)).then(() => {
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = "Copy code"; }, 1500);
+      });
+    });
+
+    load();
+  </script>
+</body>
+</html>

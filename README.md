@@ -1,0 +1,53 @@
+# 👋 Hello World in 100 Languages
+
+The same first program, in every programming language. Pick a language, see how it says hello, copy the code, run it.
+
+**Progress: 25 / 100 languages** — new languages are added a few at a time.
+
+🌐 **Gallery:** open `index.html` (works on GitHub Pages or any local server) — search a language, view its code, copy it.
+
+## Languages so far
+
+| # | Language | File | Run |
+|---|---|---|---|
+| 1 | Python | `languages/python/hello.py` | `python3 languages/python/hello.py` |
+| 2 | JavaScript | `languages/javascript/hello.js` | `node languages/javascript/hello.js` |
+| 3 | TypeScript | `languages/typescript/hello.ts` | `npx tsx languages/typescript/hello.ts` |
+| 4 | Java | `languages/java/HelloWorld.java` | `javac languages/java/HelloWorld.java && java -cp languages/java HelloWorld` |
+| 5 | C | `languages/c/hello.c` | `gcc languages/c/hello.c -o hello && ./hello` |
+| 6 | C++ | `languages/cpp/hello.cpp` | `g++ languages/cpp/hello.cpp -o hello && ./hello` |
+| 7 | C# | `languages/csharp/hello.cs` | `dotnet script languages/csharp/hello.cs` |
+| 8 | Go | `languages/go/hello.go` | `go run languages/go/hello.go` |
+| 9 | Rust | `languages/rust/hello.rs` | `rustc languages/rust/hello.rs -o hello && ./hello` |
+| 10 | Ruby | `languages/ruby/hello.rb` | `ruby languages/ruby/hello.rb` |
+| 11 | PHP | `languages/php/hello.php` | `php languages/php/hello.php` |
+| 12 | Swift | `languages/swift/hello.swift` | `swift languages/swift/hello.swift` |
+| 13 | Kotlin | `languages/kotlin/hello.kt` | `kotlinc languages/kotlin/hello.kt -include-runtime -d hello.jar && java -jar hello.jar` |
+| 14 | Dart | `languages/dart/hello.dart` | `dart languages/dart/hello.dart` |
+| 15 | R | `languages/r/hello.R` | `Rscript languages/r/hello.R` |
+| 16 | Julia | `languages/julia/hello.jl` | `julia languages/julia/hello.jl` |
+| 17 | Haskell | `languages/haskell/hello.hs` | `runhaskell languages/haskell/hello.hs` |
+| 18 | Scala | `languages/scala/hello.scala` | `scala languages/scala/hello.scala` |
+| 19 | Lua | `languages/lua/hello.lua` | `lua languages/lua/hello.lua` |
+| 20 | Perl | `languages/perl/hello.pl` | `perl languages/perl/hello.pl` |
+| 21 | Bash | `languages/bash/hello.sh` | `bash languages/bash/hello.sh` |
+| 22 | PowerShell | `languages/powershell/hello.ps1` | `pwsh languages/powershell/hello.ps1` |
+| 23 | Elixir | `languages/elixir/hello.exs` | `elixir languages/elixir/hello.exs` |
+| 24 | Zig | `languages/zig/hello.zig` | `zig run languages/zig/hello.zig` |
+| 25 | Nim | `languages/nim/hello.nim` | `nim c -r languages/nim/hello.nim` |
+
+## Add a language
+
+1. Create `languages/<name>/hello.<ext>` with a working Hello World that prints exactly `Hello, World!`.
+2. Add one line to `languages.json` (name, folder, file, run command).
+3. Run `npm test` — it checks the file exists, prints `Hello, World!`, and stays small.
+
+## Test
+
+```bash
+npm test   # checks every language in languages.json (no runtimes needed)
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).

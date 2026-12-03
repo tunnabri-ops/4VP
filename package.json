@@ -1,0 +1,1 @@
+{"description":"The same first program, in every programming language — Hello World in 100 languages, with a web gallery.","license":"MIT","name":"hello-world-100-languages","scripts":{"test":"node scripts/test-languages.mjs"},"type":"module","version":"1.0.0"}
