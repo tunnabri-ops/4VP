@@ -2,7 +2,7 @@
 
 The same first program, in every programming language. Pick a language, see how it says hello, copy the code, run it.
 
-**Progress: 25 / 100 languages** — new languages are added a few at a time.
+**Progress: 30 / 100 languages** — new languages are added a few at a time.
 
 🌐 **Gallery:** open `index.html` (works on GitHub Pages or any local server) — search a language, view its code, copy it.
 
@@ -35,6 +35,11 @@ The same first program, in every programming language. Pick a language, see how 
 | 23 | Elixir | `languages/elixir/hello.exs` | `elixir languages/elixir/hello.exs` |
 | 24 | Zig | `languages/zig/hello.zig` | `zig run languages/zig/hello.zig` |
 | 25 | Nim | `languages/nim/hello.nim` | `nim c -r languages/nim/hello.nim` |
+| 26 | Clojure | `languages/clojure/hello.clj` | `clojure languages/clojure/hello.clj` |
+| 27 | Erlang | `languages/erlang/hello.erl` | `erlc languages/erlang/hello.erl && erl -noshell -pa languages/erlang -s hello start -s init stop` |
+| 28 | F# | `languages/fsharp/hello.fsx` | `dotnet fsi languages/fsharp/hello.fsx` |
+| 29 | Groovy | `languages/groovy/hello.groovy` | `groovy languages/groovy/hello.groovy` |
+| 30 | OCaml | `languages/ocaml/hello.ml` | `ocaml languages/ocaml/hello.ml` |
 
 ## Add a language
 

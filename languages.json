@@ -1,1 +1,182 @@
-[{"file":"hello.py","folder":"python","name":"Python","run":"python3 languages/python/hello.py"},{"file":"hello.js","folder":"javascript","name":"JavaScript","run":"node languages/javascript/hello.js"},{"file":"hello.ts","folder":"typescript","name":"TypeScript","run":"npx tsx languages/typescript/hello.ts"},{"file":"HelloWorld.java","folder":"java","name":"Java","run":"javac languages/java/HelloWorld.java && java -cp languages/java HelloWorld"},{"file":"hello.c","folder":"c","name":"C","run":"gcc languages/c/hello.c -o hello && ./hello"},{"file":"hello.cpp","folder":"cpp","name":"C++","run":"g++ languages/cpp/hello.cpp -o hello && ./hello"},{"file":"hello.cs","folder":"csharp","name":"C#","run":"dotnet script languages/csharp/hello.cs"},{"file":"hello.go","folder":"go","name":"Go","run":"go run languages/go/hello.go"},{"file":"hello.rs","folder":"rust","name":"Rust","run":"rustc languages/rust/hello.rs -o hello && ./hello"},{"file":"hello.rb","folder":"ruby","name":"Ruby","run":"ruby languages/ruby/hello.rb"},{"file":"hello.php","folder":"php","name":"PHP","run":"php languages/php/hello.php"},{"file":"hello.swift","folder":"swift","name":"Swift","run":"swift languages/swift/hello.swift"},{"file":"hello.kt","folder":"kotlin","name":"Kotlin","run":"kotlinc languages/kotlin/hello.kt -include-runtime -d hello.jar && java -jar hello.jar"},{"file":"hello.dart","folder":"dart","name":"Dart","run":"dart languages/dart/hello.dart"},{"file":"hello.R","folder":"r","name":"R","run":"Rscript languages/r/hello.R"},{"file":"hello.jl","folder":"julia","name":"Julia","run":"julia languages/julia/hello.jl"},{"file":"hello.hs","folder":"haskell","name":"Haskell","run":"runhaskell languages/haskell/hello.hs"},{"file":"hello.scala","folder":"scala","name":"Scala","run":"scala languages/scala/hello.scala"},{"file":"hello.lua","folder":"lua","name":"Lua","run":"lua languages/lua/hello.lua"},{"file":"hello.pl","folder":"perl","name":"Perl","run":"perl languages/perl/hello.pl"},{"file":"hello.sh","folder":"bash","name":"Bash","run":"bash languages/bash/hello.sh"},{"file":"hello.ps1","folder":"powershell","name":"PowerShell","run":"pwsh languages/powershell/hello.ps1"},{"file":"hello.exs","folder":"elixir","name":"Elixir","run":"elixir languages/elixir/hello.exs"},{"file":"hello.zig","folder":"zig","name":"Zig","run":"zig run languages/zig/hello.zig"},{"file":"hello.nim","folder":"nim","name":"Nim","run":"nim c -r languages/nim/hello.nim"}]
+[
+  {
+    "file": "hello.py",
+    "folder": "python",
+    "name": "Python",
+    "run": "python3 languages/python/hello.py"
+  },
+  {
+    "file": "hello.js",
+    "folder": "javascript",
+    "name": "JavaScript",
+    "run": "node languages/javascript/hello.js"
+  },
+  {
+    "file": "hello.ts",
+    "folder": "typescript",
+    "name": "TypeScript",
+    "run": "npx tsx languages/typescript/hello.ts"
+  },
+  {
+    "file": "HelloWorld.java",
+    "folder": "java",
+    "name": "Java",
+    "run": "javac languages/java/HelloWorld.java && java -cp languages/java HelloWorld"
+  },
+  {
+    "file": "hello.c",
+    "folder": "c",
+    "name": "C",
+    "run": "gcc languages/c/hello.c -o hello && ./hello"
+  },
+  {
+    "file": "hello.cpp",
+    "folder": "cpp",
+    "name": "C++",
+    "run": "g++ languages/cpp/hello.cpp -o hello && ./hello"
+  },
+  {
+    "file": "hello.cs",
+    "folder": "csharp",
+    "name": "C#",
+    "run": "dotnet script languages/csharp/hello.cs"
+  },
+  {
+    "file": "hello.go",
+    "folder": "go",
+    "name": "Go",
+    "run": "go run languages/go/hello.go"
+  },
+  {
+    "file": "hello.rs",
+    "folder": "rust",
+    "name": "Rust",
+    "run": "rustc languages/rust/hello.rs -o hello && ./hello"
+  },
+  {
+    "file": "hello.rb",
+    "folder": "ruby",
+    "name": "Ruby",
+    "run": "ruby languages/ruby/hello.rb"
+  },
+  {
+    "file": "hello.php",
+    "folder": "php",
+    "name": "PHP",
+    "run": "php languages/php/hello.php"
+  },
+  {
+    "file": "hello.swift",
+    "folder": "swift",
+    "name": "Swift",
+    "run": "swift languages/swift/hello.swift"
+  },
+  {
+    "file": "hello.kt",
+    "folder": "kotlin",
+    "name": "Kotlin",
+    "run": "kotlinc languages/kotlin/hello.kt -include-runtime -d hello.jar && java -jar hello.jar"
+  },
+  {
+    "file": "hello.dart",
+    "folder": "dart",
+    "name": "Dart",
+    "run": "dart languages/dart/hello.dart"
+  },
+  {
+    "file": "hello.R",
+    "folder": "r",
+    "name": "R",
+    "run": "Rscript languages/r/hello.R"
+  },
+  {
+    "file": "hello.jl",
+    "folder": "julia",
+    "name": "Julia",
+    "run": "julia languages/julia/hello.jl"
+  },
+  {
+    "file": "hello.hs",
+    "folder": "haskell",
+    "name": "Haskell",
+    "run": "runhaskell languages/haskell/hello.hs"
+  },
+  {
+    "file": "hello.scala",
+    "folder": "scala",
+    "name": "Scala",
+    "run": "scala languages/scala/hello.scala"
+  },
+  {
+    "file": "hello.lua",
+    "folder": "lua",
+    "name": "Lua",
+    "run": "lua languages/lua/hello.lua"
+  },
+  {
+    "file": "hello.pl",
+    "folder": "perl",
+    "name": "Perl",
+    "run": "perl languages/perl/hello.pl"
+  },
+  {
+    "file": "hello.sh",
+    "folder": "bash",
+    "name": "Bash",
+    "run": "bash languages/bash/hello.sh"
+  },
+  {
+    "file": "hello.ps1",
+    "folder": "powershell",
+    "name": "PowerShell",
+    "run": "pwsh languages/powershell/hello.ps1"
+  },
+  {
+    "file": "hello.exs",
+    "folder": "elixir",
+    "name": "Elixir",
+    "run": "elixir languages/elixir/hello.exs"
+  },
+  {
+    "file": "hello.zig",
+    "folder": "zig",
+    "name": "Zig",
+    "run": "zig run languages/zig/hello.zig"
+  },
+  {
+    "file": "hello.nim",
+    "folder": "nim",
+    "name": "Nim",
+    "run": "nim c -r languages/nim/hello.nim"
+  },
+  {
+    "name": "Clojure",
+    "folder": "clojure",
+    "file": "hello.clj",
+    "run": "clojure languages/clojure/hello.clj"
+  },
+  {
+    "name": "Erlang",
+    "folder": "erlang",
+    "file": "hello.erl",
+    "run": "erlc languages/erlang/hello.erl && erl -noshell -pa languages/erlang -s hello start -s init stop"
+  },
+  {
+    "name": "F#",
+    "folder": "fsharp",
+    "file": "hello.fsx",
+    "run": "dotnet fsi languages/fsharp/hello.fsx"
+  },
+  {
+    "name": "Groovy",
+    "folder": "groovy",
+    "file": "hello.groovy",
+    "run": "groovy languages/groovy/hello.groovy"
+  },
+  {
+    "name": "OCaml",
+    "folder": "ocaml",
+    "file": "hello.ml",
+    "run": "ocaml languages/ocaml/hello.ml"
+  }
+]
