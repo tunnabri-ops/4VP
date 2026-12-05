@@ -178,5 +178,35 @@
     "folder": "ocaml",
     "file": "hello.ml",
     "run": "ocaml languages/ocaml/hello.ml"
+  },
+  {
+    "name": "Assembly",
+    "folder": "assembly",
+    "file": "hello.asm",
+    "run": "nasm -f elf64 languages/assembly/hello.asm && ld languages/assembly/hello.o -o hello && ./hello"
+  },
+  {
+    "name": "COBOL",
+    "folder": "cobol",
+    "file": "hello.cob",
+    "run": "cobc -x -free languages/cobol/hello.cob -o hello && ./hello"
+  },
+  {
+    "name": "Crystal",
+    "folder": "crystal",
+    "file": "hello.cr",
+    "run": "crystal languages/crystal/hello.cr"
+  },
+  {
+    "name": "D",
+    "folder": "d",
+    "file": "hello.d",
+    "run": "dmd -run languages/d/hello.d"
+  },
+  {
+    "name": "Fortran",
+    "folder": "fortran",
+    "file": "hello.f90",
+    "run": "gfortran languages/fortran/hello.f90 -o hello && ./hello"
   }
 ]

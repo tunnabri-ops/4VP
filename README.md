@@ -2,7 +2,7 @@
 
 The same first program, in every programming language. Pick a language, see how it says hello, copy the code, run it.
 
-**Progress: 30 / 100 languages** — new languages are added a few at a time.
+**Progress: 35 / 100 languages** — new languages are added a few at a time.
 
 🌐 **Gallery:** open `index.html` (works on GitHub Pages or any local server) — search a language, view its code, copy it.
 
@@ -40,6 +40,11 @@ The same first program, in every programming language. Pick a language, see how 
 | 28 | F# | `languages/fsharp/hello.fsx` | `dotnet fsi languages/fsharp/hello.fsx` |
 | 29 | Groovy | `languages/groovy/hello.groovy` | `groovy languages/groovy/hello.groovy` |
 | 30 | OCaml | `languages/ocaml/hello.ml` | `ocaml languages/ocaml/hello.ml` |
+| 31 | Assembly | `languages/assembly/hello.asm` | `nasm -f elf64 languages/assembly/hello.asm && ld languages/assembly/hello.o -o hello && ./hello` |
+| 32 | COBOL | `languages/cobol/hello.cob` | `cobc -x -free languages/cobol/hello.cob -o hello && ./hello` |
+| 33 | Crystal | `languages/crystal/hello.cr` | `crystal languages/crystal/hello.cr` |
+| 34 | D | `languages/d/hello.d` | `dmd -run languages/d/hello.d` |
+| 35 | Fortran | `languages/fortran/hello.f90` | `gfortran languages/fortran/hello.f90 -o hello && ./hello` |
 
 ## Add a language
 
