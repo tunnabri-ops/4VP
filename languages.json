@@ -208,5 +208,65 @@
     "folder": "fortran",
     "file": "hello.f90",
     "run": "gfortran languages/fortran/hello.f90 -o hello && ./hello"
+  },
+  {
+    "file": "hello.m",
+    "folder": "objective-c",
+    "name": "Objective-C",
+    "run": "clang languages/objective-c/hello.m -framework Foundation -o hello && ./hello"
+  },
+  {
+    "file": "hello.adb",
+    "folder": "ada",
+    "name": "Ada",
+    "run": "gnatmake languages/ada/hello.adb -o hello && ./hello"
+  },
+  {
+    "file": "hello.pas",
+    "folder": "pascal",
+    "name": "Pascal",
+    "run": "fpc languages/pascal/hello.pas -ohello && ./hello"
+  },
+  {
+    "file": "hello.lisp",
+    "folder": "common-lisp",
+    "name": "Common Lisp",
+    "run": "sbcl --script languages/common-lisp/hello.lisp"
+  },
+  {
+    "file": "hello.scm",
+    "folder": "scheme",
+    "name": "Scheme",
+    "run": "guile languages/scheme/hello.scm"
+  },
+  {
+    "file": "hello.pl",
+    "folder": "prolog",
+    "name": "Prolog",
+    "run": "swipl -q languages/prolog/hello.pl"
+  },
+  {
+    "file": "hello.m",
+    "folder": "matlab",
+    "name": "MATLAB",
+    "run": "matlab -batch \"run('languages/matlab/hello.m')\""
+  },
+  {
+    "file": "hello.vala",
+    "folder": "vala",
+    "name": "Vala",
+    "run": "valac languages/vala/hello.vala -o hello && ./hello"
+  },
+  {
+    "file": "Hello.hx",
+    "folder": "haxe",
+    "name": "Haxe",
+    "run": "haxe --main Hello --interp -cp languages/haxe"
+  },
+  {
+    "file": "hello.tcl",
+    "folder": "tcl",
+    "name": "Tcl",
+    "run": "tclsh languages/tcl/hello.tcl"
   }
 ]

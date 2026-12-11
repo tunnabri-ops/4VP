@@ -2,7 +2,7 @@
 
 The same first program, in every programming language. Pick a language, see how it says hello, copy the code, run it.
 
-**Progress: 35 / 100 languages** — new languages are added a few at a time.
+**Progress: 45 / 100 languages** — new languages are added a few at a time.
 
 🌐 **Gallery:** open `index.html` (works on GitHub Pages or any local server) — search a language, view its code, copy it.
 
@@ -45,6 +45,17 @@ The same first program, in every programming language. Pick a language, see how 
 | 33 | Crystal | `languages/crystal/hello.cr` | `crystal languages/crystal/hello.cr` |
 | 34 | D | `languages/d/hello.d` | `dmd -run languages/d/hello.d` |
 | 35 | Fortran | `languages/fortran/hello.f90` | `gfortran languages/fortran/hello.f90 -o hello && ./hello` |
+
+| 36 | Objective-C | `languages/objective-c/hello.m` | `clang languages/objective-c/hello.m -framework Foundation -o hello && ./hello` |
+| 37 | Ada | `languages/ada/hello.adb` | `gnatmake languages/ada/hello.adb -o hello && ./hello` |
+| 38 | Pascal | `languages/pascal/hello.pas` | `fpc languages/pascal/hello.pas -ohello && ./hello` |
+| 39 | Common Lisp | `languages/common-lisp/hello.lisp` | `sbcl --script languages/common-lisp/hello.lisp` |
+| 40 | Scheme | `languages/scheme/hello.scm` | `guile languages/scheme/hello.scm` |
+| 41 | Prolog | `languages/prolog/hello.pl` | `swipl -q languages/prolog/hello.pl` |
+| 42 | MATLAB | `languages/matlab/hello.m` | `matlab -batch "run('languages/matlab/hello.m')"` |
+| 43 | Vala | `languages/vala/hello.vala` | `valac languages/vala/hello.vala -o hello && ./hello` |
+| 44 | Haxe | `languages/haxe/Hello.hx` | `haxe --main Hello --interp -cp languages/haxe` |
+| 45 | Tcl | `languages/tcl/hello.tcl` | `tclsh languages/tcl/hello.tcl` |
 
 ## Add a language
 
