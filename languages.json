@@ -1,272 +1,602 @@
 [
-  {
-    "file": "hello.py",
-    "folder": "python",
-    "name": "Python",
-    "run": "python3 languages/python/hello.py"
-  },
-  {
-    "file": "hello.js",
-    "folder": "javascript",
-    "name": "JavaScript",
-    "run": "node languages/javascript/hello.js"
-  },
-  {
-    "file": "hello.ts",
-    "folder": "typescript",
-    "name": "TypeScript",
-    "run": "npx tsx languages/typescript/hello.ts"
-  },
-  {
-    "file": "HelloWorld.java",
-    "folder": "java",
-    "name": "Java",
-    "run": "javac languages/java/HelloWorld.java && java -cp languages/java HelloWorld"
-  },
-  {
-    "file": "hello.c",
-    "folder": "c",
-    "name": "C",
-    "run": "gcc languages/c/hello.c -o hello && ./hello"
-  },
-  {
-    "file": "hello.cpp",
-    "folder": "cpp",
-    "name": "C++",
-    "run": "g++ languages/cpp/hello.cpp -o hello && ./hello"
-  },
-  {
-    "file": "hello.cs",
-    "folder": "csharp",
-    "name": "C#",
-    "run": "dotnet script languages/csharp/hello.cs"
-  },
-  {
-    "file": "hello.go",
-    "folder": "go",
-    "name": "Go",
-    "run": "go run languages/go/hello.go"
-  },
-  {
-    "file": "hello.rs",
-    "folder": "rust",
-    "name": "Rust",
-    "run": "rustc languages/rust/hello.rs -o hello && ./hello"
-  },
-  {
-    "file": "hello.rb",
-    "folder": "ruby",
-    "name": "Ruby",
-    "run": "ruby languages/ruby/hello.rb"
-  },
-  {
-    "file": "hello.php",
-    "folder": "php",
-    "name": "PHP",
-    "run": "php languages/php/hello.php"
-  },
-  {
-    "file": "hello.swift",
-    "folder": "swift",
-    "name": "Swift",
-    "run": "swift languages/swift/hello.swift"
-  },
-  {
-    "file": "hello.kt",
-    "folder": "kotlin",
-    "name": "Kotlin",
-    "run": "kotlinc languages/kotlin/hello.kt -include-runtime -d hello.jar && java -jar hello.jar"
-  },
-  {
-    "file": "hello.dart",
-    "folder": "dart",
-    "name": "Dart",
-    "run": "dart languages/dart/hello.dart"
-  },
-  {
-    "file": "hello.R",
-    "folder": "r",
-    "name": "R",
-    "run": "Rscript languages/r/hello.R"
-  },
-  {
-    "file": "hello.jl",
-    "folder": "julia",
-    "name": "Julia",
-    "run": "julia languages/julia/hello.jl"
-  },
-  {
-    "file": "hello.hs",
-    "folder": "haskell",
-    "name": "Haskell",
-    "run": "runhaskell languages/haskell/hello.hs"
-  },
-  {
-    "file": "hello.scala",
-    "folder": "scala",
-    "name": "Scala",
-    "run": "scala languages/scala/hello.scala"
-  },
-  {
-    "file": "hello.lua",
-    "folder": "lua",
-    "name": "Lua",
-    "run": "lua languages/lua/hello.lua"
-  },
-  {
-    "file": "hello.pl",
-    "folder": "perl",
-    "name": "Perl",
-    "run": "perl languages/perl/hello.pl"
-  },
-  {
-    "file": "hello.sh",
-    "folder": "bash",
-    "name": "Bash",
-    "run": "bash languages/bash/hello.sh"
-  },
-  {
-    "file": "hello.ps1",
-    "folder": "powershell",
-    "name": "PowerShell",
-    "run": "pwsh languages/powershell/hello.ps1"
-  },
-  {
-    "file": "hello.exs",
-    "folder": "elixir",
-    "name": "Elixir",
-    "run": "elixir languages/elixir/hello.exs"
-  },
-  {
-    "file": "hello.zig",
-    "folder": "zig",
-    "name": "Zig",
-    "run": "zig run languages/zig/hello.zig"
-  },
-  {
-    "file": "hello.nim",
-    "folder": "nim",
-    "name": "Nim",
-    "run": "nim c -r languages/nim/hello.nim"
-  },
-  {
-    "name": "Clojure",
-    "folder": "clojure",
-    "file": "hello.clj",
-    "run": "clojure languages/clojure/hello.clj"
-  },
-  {
-    "name": "Erlang",
-    "folder": "erlang",
-    "file": "hello.erl",
-    "run": "erlc languages/erlang/hello.erl && erl -noshell -pa languages/erlang -s hello start -s init stop"
-  },
-  {
-    "name": "F#",
-    "folder": "fsharp",
-    "file": "hello.fsx",
-    "run": "dotnet fsi languages/fsharp/hello.fsx"
-  },
-  {
-    "name": "Groovy",
-    "folder": "groovy",
-    "file": "hello.groovy",
-    "run": "groovy languages/groovy/hello.groovy"
-  },
-  {
-    "name": "OCaml",
-    "folder": "ocaml",
-    "file": "hello.ml",
-    "run": "ocaml languages/ocaml/hello.ml"
-  },
-  {
-    "name": "Assembly",
-    "folder": "assembly",
-    "file": "hello.asm",
-    "run": "nasm -f elf64 languages/assembly/hello.asm && ld languages/assembly/hello.o -o hello && ./hello"
-  },
-  {
-    "name": "COBOL",
-    "folder": "cobol",
-    "file": "hello.cob",
-    "run": "cobc -x -free languages/cobol/hello.cob -o hello && ./hello"
-  },
-  {
-    "name": "Crystal",
-    "folder": "crystal",
-    "file": "hello.cr",
-    "run": "crystal languages/crystal/hello.cr"
-  },
-  {
-    "name": "D",
-    "folder": "d",
-    "file": "hello.d",
-    "run": "dmd -run languages/d/hello.d"
-  },
-  {
-    "name": "Fortran",
-    "folder": "fortran",
-    "file": "hello.f90",
-    "run": "gfortran languages/fortran/hello.f90 -o hello && ./hello"
-  },
-  {
-    "file": "hello.m",
-    "folder": "objective-c",
-    "name": "Objective-C",
-    "run": "clang languages/objective-c/hello.m -framework Foundation -o hello && ./hello"
-  },
-  {
-    "file": "hello.adb",
-    "folder": "ada",
-    "name": "Ada",
-    "run": "gnatmake languages/ada/hello.adb -o hello && ./hello"
-  },
-  {
-    "file": "hello.pas",
-    "folder": "pascal",
-    "name": "Pascal",
-    "run": "fpc languages/pascal/hello.pas -ohello && ./hello"
-  },
-  {
-    "file": "hello.lisp",
-    "folder": "common-lisp",
-    "name": "Common Lisp",
-    "run": "sbcl --script languages/common-lisp/hello.lisp"
-  },
-  {
-    "file": "hello.scm",
-    "folder": "scheme",
-    "name": "Scheme",
-    "run": "guile languages/scheme/hello.scm"
-  },
-  {
-    "file": "hello.pl",
-    "folder": "prolog",
-    "name": "Prolog",
-    "run": "swipl -q languages/prolog/hello.pl"
-  },
-  {
-    "file": "hello.m",
-    "folder": "matlab",
-    "name": "MATLAB",
-    "run": "matlab -batch \"run('languages/matlab/hello.m')\""
-  },
-  {
-    "file": "hello.vala",
-    "folder": "vala",
-    "name": "Vala",
-    "run": "valac languages/vala/hello.vala -o hello && ./hello"
-  },
-  {
-    "file": "Hello.hx",
-    "folder": "haxe",
-    "name": "Haxe",
-    "run": "haxe --main Hello --interp -cp languages/haxe"
-  },
-  {
-    "file": "hello.tcl",
-    "folder": "tcl",
-    "name": "Tcl",
-    "run": "tclsh languages/tcl/hello.tcl"
-  }
+ {
+  "file": "hello.py",
+  "folder": "python",
+  "name": "Python",
+  "run": "python3 languages/python/hello.py"
+ },
+ {
+  "file": "hello.js",
+  "folder": "javascript",
+  "name": "JavaScript",
+  "run": "node languages/javascript/hello.js"
+ },
+ {
+  "file": "hello.ts",
+  "folder": "typescript",
+  "name": "TypeScript",
+  "run": "npx tsx languages/typescript/hello.ts"
+ },
+ {
+  "file": "HelloWorld.java",
+  "folder": "java",
+  "name": "Java",
+  "run": "javac languages/java/HelloWorld.java && java -cp languages/java HelloWorld"
+ },
+ {
+  "file": "hello.c",
+  "folder": "c",
+  "name": "C",
+  "run": "gcc languages/c/hello.c -o hello && ./hello"
+ },
+ {
+  "file": "hello.cpp",
+  "folder": "cpp",
+  "name": "C++",
+  "run": "g++ languages/cpp/hello.cpp -o hello && ./hello"
+ },
+ {
+  "file": "hello.cs",
+  "folder": "csharp",
+  "name": "C#",
+  "run": "dotnet script languages/csharp/hello.cs"
+ },
+ {
+  "file": "hello.go",
+  "folder": "go",
+  "name": "Go",
+  "run": "go run languages/go/hello.go"
+ },
+ {
+  "file": "hello.rs",
+  "folder": "rust",
+  "name": "Rust",
+  "run": "rustc languages/rust/hello.rs -o hello && ./hello"
+ },
+ {
+  "file": "hello.rb",
+  "folder": "ruby",
+  "name": "Ruby",
+  "run": "ruby languages/ruby/hello.rb"
+ },
+ {
+  "file": "hello.php",
+  "folder": "php",
+  "name": "PHP",
+  "run": "php languages/php/hello.php"
+ },
+ {
+  "file": "hello.swift",
+  "folder": "swift",
+  "name": "Swift",
+  "run": "swift languages/swift/hello.swift"
+ },
+ {
+  "file": "hello.kt",
+  "folder": "kotlin",
+  "name": "Kotlin",
+  "run": "kotlinc languages/kotlin/hello.kt -include-runtime -d hello.jar && java -jar hello.jar"
+ },
+ {
+  "file": "hello.dart",
+  "folder": "dart",
+  "name": "Dart",
+  "run": "dart languages/dart/hello.dart"
+ },
+ {
+  "file": "hello.R",
+  "folder": "r",
+  "name": "R",
+  "run": "Rscript languages/r/hello.R"
+ },
+ {
+  "file": "hello.jl",
+  "folder": "julia",
+  "name": "Julia",
+  "run": "julia languages/julia/hello.jl"
+ },
+ {
+  "file": "hello.hs",
+  "folder": "haskell",
+  "name": "Haskell",
+  "run": "runhaskell languages/haskell/hello.hs"
+ },
+ {
+  "file": "hello.scala",
+  "folder": "scala",
+  "name": "Scala",
+  "run": "scala languages/scala/hello.scala"
+ },
+ {
+  "file": "hello.lua",
+  "folder": "lua",
+  "name": "Lua",
+  "run": "lua languages/lua/hello.lua"
+ },
+ {
+  "file": "hello.pl",
+  "folder": "perl",
+  "name": "Perl",
+  "run": "perl languages/perl/hello.pl"
+ },
+ {
+  "file": "hello.sh",
+  "folder": "bash",
+  "name": "Bash",
+  "run": "bash languages/bash/hello.sh"
+ },
+ {
+  "file": "hello.ps1",
+  "folder": "powershell",
+  "name": "PowerShell",
+  "run": "pwsh languages/powershell/hello.ps1"
+ },
+ {
+  "file": "hello.exs",
+  "folder": "elixir",
+  "name": "Elixir",
+  "run": "elixir languages/elixir/hello.exs"
+ },
+ {
+  "file": "hello.zig",
+  "folder": "zig",
+  "name": "Zig",
+  "run": "zig run languages/zig/hello.zig"
+ },
+ {
+  "file": "hello.nim",
+  "folder": "nim",
+  "name": "Nim",
+  "run": "nim c -r languages/nim/hello.nim"
+ },
+ {
+  "name": "Clojure",
+  "folder": "clojure",
+  "file": "hello.clj",
+  "run": "clojure languages/clojure/hello.clj"
+ },
+ {
+  "name": "Erlang",
+  "folder": "erlang",
+  "file": "hello.erl",
+  "run": "erlc languages/erlang/hello.erl && erl -noshell -pa languages/erlang -s hello start -s init stop"
+ },
+ {
+  "name": "F#",
+  "folder": "fsharp",
+  "file": "hello.fsx",
+  "run": "dotnet fsi languages/fsharp/hello.fsx"
+ },
+ {
+  "name": "Groovy",
+  "folder": "groovy",
+  "file": "hello.groovy",
+  "run": "groovy languages/groovy/hello.groovy"
+ },
+ {
+  "name": "OCaml",
+  "folder": "ocaml",
+  "file": "hello.ml",
+  "run": "ocaml languages/ocaml/hello.ml"
+ },
+ {
+  "name": "Assembly",
+  "folder": "assembly",
+  "file": "hello.asm",
+  "run": "nasm -f elf64 languages/assembly/hello.asm && ld languages/assembly/hello.o -o hello && ./hello"
+ },
+ {
+  "name": "COBOL",
+  "folder": "cobol",
+  "file": "hello.cob",
+  "run": "cobc -x -free languages/cobol/hello.cob -o hello && ./hello"
+ },
+ {
+  "name": "Crystal",
+  "folder": "crystal",
+  "file": "hello.cr",
+  "run": "crystal languages/crystal/hello.cr"
+ },
+ {
+  "name": "D",
+  "folder": "d",
+  "file": "hello.d",
+  "run": "dmd -run languages/d/hello.d"
+ },
+ {
+  "name": "Fortran",
+  "folder": "fortran",
+  "file": "hello.f90",
+  "run": "gfortran languages/fortran/hello.f90 -o hello && ./hello"
+ },
+ {
+  "file": "hello.m",
+  "folder": "objective-c",
+  "name": "Objective-C",
+  "run": "clang languages/objective-c/hello.m -framework Foundation -o hello && ./hello"
+ },
+ {
+  "file": "hello.adb",
+  "folder": "ada",
+  "name": "Ada",
+  "run": "gnatmake languages/ada/hello.adb -o hello && ./hello"
+ },
+ {
+  "file": "hello.pas",
+  "folder": "pascal",
+  "name": "Pascal",
+  "run": "fpc languages/pascal/hello.pas -ohello && ./hello"
+ },
+ {
+  "file": "hello.lisp",
+  "folder": "common-lisp",
+  "name": "Common Lisp",
+  "run": "sbcl --script languages/common-lisp/hello.lisp"
+ },
+ {
+  "file": "hello.scm",
+  "folder": "scheme",
+  "name": "Scheme",
+  "run": "guile languages/scheme/hello.scm"
+ },
+ {
+  "file": "hello.pl",
+  "folder": "prolog",
+  "name": "Prolog",
+  "run": "swipl -q languages/prolog/hello.pl"
+ },
+ {
+  "file": "hello.m",
+  "folder": "matlab",
+  "name": "MATLAB",
+  "run": "matlab -batch \"run('languages/matlab/hello.m')\""
+ },
+ {
+  "file": "hello.vala",
+  "folder": "vala",
+  "name": "Vala",
+  "run": "valac languages/vala/hello.vala -o hello && ./hello"
+ },
+ {
+  "file": "Hello.hx",
+  "folder": "haxe",
+  "name": "Haxe",
+  "run": "haxe --main Hello --interp -cp languages/haxe"
+ },
+ {
+  "file": "hello.tcl",
+  "folder": "tcl",
+  "name": "Tcl",
+  "run": "tclsh languages/tcl/hello.tcl"
+ },
+ {
+  "file": "hello.sql",
+  "folder": "sql",
+  "name": "SQL",
+  "run": "sqlite3 :memory: < languages/sql/hello.sql"
+ },
+ {
+  "file": "Hello.sol",
+  "folder": "solidity",
+  "name": "Solidity",
+  "run": "solc languages/solidity/Hello.sol"
+ },
+ {
+  "file": "hello.vb",
+  "folder": "visual-basic",
+  "name": "Visual Basic",
+  "run": "dotnet run --project languages/visual-basic"
+ },
+ {
+  "file": "hello.abap",
+  "folder": "abap",
+  "name": "ABAP",
+  "run": "abap languages/abap/hello.abap"
+ },
+ {
+  "file": "hello.apex",
+  "folder": "apex",
+  "name": "Apex",
+  "run": "sf apex run --file languages/apex/hello.apex"
+ },
+ {
+  "file": "hello.sas",
+  "folder": "sas",
+  "name": "SAS",
+  "run": "sas languages/sas/hello.sas"
+ },
+ {
+  "file": "hello.vhd",
+  "folder": "vhdl",
+  "name": "VHDL",
+  "run": "ghdl -r hello"
+ },
+ {
+  "file": "hello.v",
+  "folder": "verilog",
+  "name": "Verilog",
+  "run": "iverilog languages/verilog/hello.v -o hello && vvp hello"
+ },
+ {
+  "file": "hello.sv",
+  "folder": "systemverilog",
+  "name": "SystemVerilog",
+  "run": "iverilog -g2012 languages/systemverilog/hello.sv -o hello && vvp hello"
+ },
+ {
+  "file": "hello.gcode",
+  "folder": "gcode",
+  "name": "G-code",
+  "run": "gcode languages/gcode/hello.gcode"
+ },
+ {
+  "file": "hello.awk",
+  "folder": "awk",
+  "name": "AWK",
+  "run": "awk -f languages/awk/hello.awk"
+ },
+ {
+  "file": "hello.sed",
+  "folder": "sed",
+  "name": "Sed",
+  "run": "echo x | sed -f languages/sed/hello.sed"
+ },
+ {
+  "file": "hello.vim",
+  "folder": "vimscript",
+  "name": "Vimscript",
+  "run": "vim -Nu NONE -S languages/vimscript/hello.vim"
+ },
+ {
+  "file": "hello.el",
+  "folder": "emacs-lisp",
+  "name": "Emacs Lisp",
+  "run": "emacs --batch -l languages/emacs-lisp/hello.el"
+ },
+ {
+  "file": "hello.rkt",
+  "folder": "racket",
+  "name": "Racket",
+  "run": "racket languages/racket/hello.rkt"
+ },
+ {
+  "file": "hello.st",
+  "folder": "smalltalk",
+  "name": "Smalltalk",
+  "run": "gst languages/smalltalk/hello.st"
+ },
+ {
+  "file": "hello.fs",
+  "folder": "forth",
+  "name": "Forth",
+  "run": "gforth languages/forth/hello.fs"
+ },
+ {
+  "file": "hello.apl",
+  "folder": "apl",
+  "name": "APL",
+  "run": "apl -f languages/apl/hello.apl"
+ },
+ {
+  "file": "hello.ijs",
+  "folder": "j",
+  "name": "J",
+  "run": "jconsole languages/j/hello.ijs"
+ },
+ {
+  "file": "hello.q",
+  "folder": "q",
+  "name": "q",
+  "run": "q languages/q/hello.q"
+ },
+ {
+  "file": "hello.io",
+  "folder": "io",
+  "name": "Io",
+  "run": "io languages/io/hello.io"
+ },
+ {
+  "file": "hello.pike",
+  "folder": "pike",
+  "name": "Pike",
+  "run": "pike languages/pike/hello.pike"
+ },
+ {
+  "file": "hello.nut",
+  "folder": "squirrel",
+  "name": "Squirrel",
+  "run": "sq languages/squirrel/hello.nut"
+ },
+ {
+  "file": "hello.as",
+  "folder": "angelscript",
+  "name": "AngelScript",
+  "run": "angelscript languages/angelscript/hello.as"
+ },
+ {
+  "file": "hello.gd",
+  "folder": "gdscript",
+  "name": "GDScript",
+  "run": "godot --script languages/gdscript/hello.gd"
+ },
+ {
+  "file": "hello.vy",
+  "folder": "vyper",
+  "name": "Vyper",
+  "run": "vyper languages/vyper/hello.vy"
+ },
+ {
+  "file": "hello.move",
+  "folder": "move",
+  "name": "Move",
+  "run": "move run languages/move/hello.move"
+ },
+ {
+  "file": "hello.cairo",
+  "folder": "cairo",
+  "name": "Cairo",
+  "run": "scarb cairo-run"
+ },
+ {
+  "file": "hello.carbon",
+  "folder": "carbon",
+  "name": "Carbon",
+  "run": "carbon run languages/carbon/hello.carbon"
+ },
+ {
+  "file": "hello.mojo",
+  "folder": "mojo",
+  "name": "Mojo",
+  "run": "mojo languages/mojo/hello.mojo"
+ },
+ {
+  "file": "hello.gleam",
+  "folder": "gleam",
+  "name": "Gleam",
+  "run": "gleam run"
+ },
+ {
+  "file": "hello.roc",
+  "folder": "roc",
+  "name": "Roc",
+  "run": "roc languages/roc/hello.roc"
+ },
+ {
+  "file": "Hello.elm",
+  "folder": "elm",
+  "name": "Elm",
+  "run": "elm reactor"
+ },
+ {
+  "file": "Hello.purs",
+  "folder": "purescript",
+  "name": "PureScript",
+  "run": "spago run"
+ },
+ {
+  "file": "hello.idr",
+  "folder": "idris",
+  "name": "Idris",
+  "run": "idris2 languages/idris/hello.idr"
+ },
+ {
+  "file": "Hello.agda",
+  "folder": "agda",
+  "name": "Agda",
+  "run": "agda languages/agda/Hello.agda"
+ },
+ {
+  "file": "hello.v",
+  "folder": "coq",
+  "name": "Coq",
+  "run": "coqc languages/coq/hello.v"
+ },
+ {
+  "file": "hello.lean",
+  "folder": "lean",
+  "name": "Lean",
+  "run": "lean languages/lean/hello.lean"
+ },
+ {
+  "file": "hello.dats",
+  "folder": "ats",
+  "name": "ATS",
+  "run": "patscc languages/ats/hello.dats -o hello && ./hello"
+ },
+ {
+  "file": "hello.m",
+  "folder": "mercury",
+  "name": "Mercury",
+  "run": "mmc --make hello && ./hello"
+ },
+ {
+  "file": "hello.oz",
+  "folder": "oz",
+  "name": "Oz",
+  "run": "ozc -x languages/oz/hello.oz -o hello && ./hello"
+ },
+ {
+  "file": "hello.dylan",
+  "folder": "dylan",
+  "name": "Dylan",
+  "run": "dylan-compiler -build languages/dylan/hello.dylan"
+ },
+ {
+  "file": "hello.e",
+  "folder": "eiffel",
+  "name": "Eiffel",
+  "run": "ec -finalize -c_compile && ./EIFGENs/hello/F_code/hello"
+ },
+ {
+  "file": "hello.mod",
+  "folder": "modula2",
+  "name": "Modula-2",
+  "run": "gm2 languages/modula2/hello.mod -o hello && ./hello"
+ },
+ {
+  "file": "Hello.Mod",
+  "folder": "oberon",
+  "name": "Oberon",
+  "run": "obnc languages/oberon/Hello.Mod && ./Hello"
+ },
+ {
+  "file": "hello.a68",
+  "folder": "algol68",
+  "name": "Algol 68",
+  "run": "a68g languages/algol68/hello.a68"
+ },
+ {
+  "file": "hello.sim",
+  "folder": "simula",
+  "name": "Simula",
+  "run": "cim languages/simula/hello.sim && ./hello"
+ },
+ {
+  "file": "hello.sno",
+  "folder": "snobol",
+  "name": "SNOBOL",
+  "run": "snobol4 languages/snobol/hello.sno"
+ },
+ {
+  "file": "hello.icn",
+  "folder": "icon",
+  "name": "Icon",
+  "run": "icont languages/icon/hello.icn && ./hello"
+ },
+ {
+  "file": "hello.rexx",
+  "folder": "rexx",
+  "name": "Rexx",
+  "run": "rexx languages/rexx/hello.rexx"
+ },
+ {
+  "file": "hello.pli",
+  "folder": "pli",
+  "name": "PL/I",
+  "run": "pli languages/pli/hello.pli"
+ },
+ {
+  "file": "hello.rpgle",
+  "folder": "rpg",
+  "name": "RPG",
+  "run": "rpg languages/rpg/hello.rpgle"
+ },
+ {
+  "file": "hello.bat",
+  "folder": "batch",
+  "name": "Batch",
+  "run": "cmd /c languages\\batch\\hello.bat"
+ },
+ {
+  "file": "hello.applescript",
+  "folder": "applescript",
+  "name": "AppleScript",
+  "run": "osascript languages/applescript/hello.applescript"
+ },
+ {
+  "file": "hello.logo",
+  "folder": "logo",
+  "name": "Logo",
+  "run": "ucblogo languages/logo/hello.logo"
+ }
 ]
