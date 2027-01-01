@@ -27,34 +27,46 @@
     const $ = (id) => document.getElementById(id);
 
     function escapeHtml(s) {
-      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      return String(s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    async function fetchText(url) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+      return res.text();
     }
 
     async function load() {
       let registry;
       try {
-        registry = await (await fetch("languages.json")).json();
+        registry = JSON.parse(await fetchText("languages.json"));
       } catch {
         $("loadError").hidden = false;
         return;
       }
       $("langCount").textContent = registry.length;
-      const cards = [];
-      for (const lang of registry) {
-        let code = "";
+      // Load every snippet in parallel instead of one request at a time;
+      // a failed file shows a note on its own card, not the error page.
+      const cards = await Promise.all(registry.map(async (lang) => {
+        let code;
         try {
-          code = await (await fetch(`languages/${lang.folder}/${lang.file}`)).text();
+          code = await fetchText(`languages/${lang.folder}/${lang.file}`);
         } catch {
           code = "(could not load code)";
         }
-        cards.push({ lang, code });
-      }
+        return { lang, code };
+      }));
       render(cards, "");
       $("searchInput").addEventListener("input", (e) => render(cards, e.target.value.trim().toLowerCase()));
     }
 
     function render(cards, query) {
-      const list = cards.filter(({ lang }) => !query || lang.name.toLowerCase().includes(query));
+      const list = cards.filter(({ lang }) => !query
+        || lang.name.toLowerCase().includes(query)
+        || lang.folder.toLowerCase().includes(query)
+        || lang.file.toLowerCase().includes(query));
       $("gallery").innerHTML = list.map(({ lang, code }) => `
         <article class="card">
           <div class="card-head">
